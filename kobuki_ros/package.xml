@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>kobuki_ros</name>
+  <version>2.0.0</version>
+  <description>Set of drivers to talk to the kobuki base.</description>
+  <maintainer email="bozhang@codeaurora.org">Bo Zhang</maintainer>
+  <license>BSD</license>
+  <author email="bozhang@codeaurora.org">Bo Zhang</author>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <build_depend>kobuki_msgs</build_depend>
+  <exec_depend>kobuki_msgs</exec_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
