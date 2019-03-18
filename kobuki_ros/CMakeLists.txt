@@ -47,17 +47,19 @@ target_link_libraries(
   kobuki_ros
     ${rclcpp_LIBRARIES}
     ${rmw_implementation_LIBRARIES}
-	${kobuki_driver_LIBRARIES}
-	${kobuki_msgs_LIBRARIES}
+    ${kobuki_driver_LIBRARIES}
+    ${kobuki_msgs_LIBRARIES}
     ${std_msgs_LIBRARIES}
-	${geometry_msgs_LIBRARIES}
-	${nav_msgs_LIBRARIES}
-	${tf2_ros_LIBRARIES}
-	${sensor_msgs_LIBRARIES}
-	${builtin_interfaces_LIBRARIES}
-	${tf2_LIBRARIES}
-	ecl_geometry::ecl_geometry
+    ${geometry_msgs_LIBRARIES}
+    ${nav_msgs_LIBRARIES}
+    ${tf2_ros_LIBRARIES}
+    ${sensor_msgs_LIBRARIES}
+    ${builtin_interfaces_LIBRARIES}
+    ${tf2_LIBRARIES}
+    ecl_geometry::ecl_geometry
     ecl_threads::ecl_threads
+    ecl_devices::ecl_devices
+    ecl_mobile_robot::ecl_mobile_robot
 )
 
 
